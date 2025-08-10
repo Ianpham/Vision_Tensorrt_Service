@@ -1,0 +1,3 @@
+/usr/bin/ar qc libvision_tensorrt_core.a CMakeFiles/vision_tensorrt_core.dir/core/tensorrt_engine.cpp.o CMakeFiles/vision_tensorrt_core.dir/core/context_pool.cpp.o CMakeFiles/vision_tensorrt_core.dir/core/memory_manager.cpp.o CMakeFiles/vision_tensorrt_core.dir/inference/batch_processor.cpp.o CMakeFiles/vision_tensorrt_core.dir/inference/pipeline_optimizer.cpp.o CMakeFiles/vision_tensorrt_core.dir/utils/cuda_utils.cpp.o
+/usr/bin/ar q libvision_tensorrt_core.a CMakeFiles/vision_tensorrt_core.dir/cmake_device_link.o
+/usr/bin/ranlib libvision_tensorrt_core.a
